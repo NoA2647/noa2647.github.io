@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcf9f3">
+  <meta name="description" content="Amirhossein Joghataei researches LLM safety, auditable reasoning and agentic AI, and builds physician-guided healthcare agents.">
+  <title>Amirhossein Joghataei · LLM safety and agentic AI</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#academics">Skip to academic background</a>
+  <div class="page" id="top">
+    <header>
+      <a class="monogram" href="#top" aria-label="Amirhossein Joghataei, home">AJ</a>
+      <nav aria-label="Main navigation">
+        <a href="#academics">Academics</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <main>
+      <section class="intro" aria-labelledby="name">
+        <img class="graph" src="evidence-path.png" alt="" width="1260" height="756">
+        <div class="intro-copy">
+          <h1 id="name">Amirhossein<br>Joghataei</h1>
+          <p class="lead">I build healthcare LLM agents and work with physicians to define when an agent should defer to a doctor. My research interests include evaluating those decisions and making the evidence behind multi-step answers easier to inspect.</p>
+        </div>
+        <p class="seeking">I’m seeking PhD opportunities in LLM safety and agentic AI.</p>
+        <div class="links">
+          <a class="button" href="Amirhossein-Joghataei-CV.pdf">View CV</a>
+          <a href="mailto:amir.h.joghataei003@gmail.com">Email</a>
+          <a href="https://github.com/NoA2647">GitHub</a>
+        </div>
+      </section>
+      <section id="academics" class="section" aria-labelledby="academic-title">
+        <h2 id="academic-title">Academic background</h2>
+        <article class="feature degree">
+          <h3>MSc in Computer Science <span class="specialism">– Artificial Intelligence</span></h3>
+          <p class="meta">Amirkabir University of Technology <span>·</span> 2023–2026 <span>·</span> GPA 4/4</p>
+          <h4>Thesis overview</h4>
+          <p>For my thesis, I developed a method that breaks a question into smaller steps and searches Wikidata for supporting facts. The system returns the chain of facts behind each answer and can abstain when the evidence is insufficient.</p>
+        </article>
+        <article class="entry">
+          <h3>BSc in Computer Science</h3>
+          <p class="meta">Amirkabir University of Technology <span>·</span> 2018–2023</p>
+          <p>I built a <a href="https://github.com/NoA2647/ai-assistant">Persian voice assistant</a> that detects a user’s intent and performs tasks such as searching Wikipedia and recommending films.</p>
+        </article>
+        <article class="entry">
+          <h3>Teaching &amp; mentorship</h3>
+          <p>I later mentored eight undergraduates who extended that assistant with seven new tools. I also served as a teaching assistant for Natural Language Processing and for two semesters of Artificial Intelligence.</p>
+        </article>
+      </section>
+      <section id="experience" class="section" aria-labelledby="work-title">
+        <h2 id="work-title">Work experience</h2>
+        <div class="role"><h3>AI Developer · NextGenAi</h3><span class="dates">April 2025–present</span></div>
+        <article class="feature">
+          <h3>Motherly</h3>
+          <p class="meta">Physician-guided pregnancy-care agent</p>
+          <p>I built a LangGraph agent that answers pregnancy-care questions using each user’s medical history, reported symptoms, and stage of pregnancy. I worked with in-house physicians who reviewed its responses and defined which questions it could answer and when it should defer to a doctor. I translated their guidance into guardrails, served the agent through FastAPI, and deployed it with Docker.</p>
+        </article>
+        <article class="entry">
+          <h3>Therapai</h3>
+          <p class="meta">LLM fine-tuning for postpartum mental health support</p>
+          <p>I de-identified a dataset of 160,000 doctor–patient psychology question–answer pairs and used it to fine-tune Llama-medx_v3.2 with LoRA and QLoRA for a postpartum support application.</p>
+        </article>
+      </section>
+    </main>
+    <footer id="contact">
+      <h2>Contact</h2>
+      <div class="contact-links">
+        <a href="mailto:amir.h.joghataei003@gmail.com">amir.h.joghataei003@gmail.com</a>
+        <a href="https://github.com/NoA2647">GitHub</a>
+        <a href="https://www.linkedin.com/in/amir2647/">LinkedIn</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
